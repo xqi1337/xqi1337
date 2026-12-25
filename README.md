@@ -5,7 +5,7 @@
 └# fastfetch
 ```
 
-```css
+```console
  _____________________________________
 < Welcome to my personal github page! >
  ------------------------------------- 
