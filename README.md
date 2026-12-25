@@ -50,7 +50,7 @@ Discord: xqi
 xqi1337@github:~$ sudo echo "* * * * * /usr/local/bin/catchbugs" >> /tmp/crontab$$
 ```
 
-```console
+```csharp
 [sudo] Password for xqi1337:
 
 CATching bugs in code...
