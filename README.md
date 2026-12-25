@@ -1,8 +1,11 @@
+
+
 ```console
-xqi1337@github:~$ fastfetch
+┌(xqi1337@github)-[~]
+└# fastfetch
 ```
 
-```
+```css
  _____________________________________
 < Welcome to my personal github page! >
  ------------------------------------- 
@@ -17,7 +20,7 @@ xqi1337@github:~$ fastfetch
 
 <img align="left" src="https://github.com/xqi1337/xqi1337/blob/main/cropped.png" alt="Unfortunately I didn't find the author of the pic, feel to open a pull request if found" width="320" /> 
 
-```csharp
+```lua
 xqi1337@github
 -------------------------
 OS: Arch Linux x86_64
@@ -47,7 +50,7 @@ Discord: xqi
 xqi1337@github:~$ sudo echo "* * * * * /usr/local/bin/catchbugs" >> /tmp/crontab$$
 ```
 
-```
+```css
 [sudo] Password for xqi1337:
 
 CATching bugs in code...
